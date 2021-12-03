@@ -19,12 +19,9 @@ All of these values are encoded as DC voltages that are fed to Arduino A/D input
 The power comes from a tapped asymmetrical 3S lithium-ion pack built with 28 [LG 18650 cells](https://github.com/robertbedichek/solartracker/blob/main/LG_18650_specification.pdf).  The first stage has 20 cells in parallel and the second and third stages have four cells each.  The first stage generates the 4V power for the hydraulic motor and the combination all all three stages generates the 12 volts used by everything else (the Arduino, the contactor's control inputs, wind speed sensor, etc.).
 
 
-
-
-
-This is a manual way to make the panels go up and down without needing the Arduino controller working using this
+There is manual control to allow one to make the panels go up and down without needing the Arduino controller to be working.  This manual control uses this
 [manual-control pendant](https://github.com/robertbedichek/solartracker/blob/main/contactor_wiring_diagram.pdf).  The manual control directly drives the 12V inputs of the contactor, in parallel with the signals coming from the controller.
 
-In order to make the controller work, I modified the [Ocean Controls](https://github.com/robertbedichek/solartracker/blob/main/KTA-223v3_sch.pdf) circuit board.  I removed the four pull-up resistors on the output of the otpo-isolators so that I could use more of the Arduino analog inputs.  I also used the built-in I2C interface in the ATMega328P microcontroller for communication with an Adafruit LCD display and key buttons as well as a real time clock.  This required that I moved the control of the RS-485 transmit driver to another output.
+In order to make the controller work, I modified the [Ocean Controls circuit board](https://github.com/robertbedichek/solartracker/blob/main/KTA-223v3_sch.pdf).  I removed the four pull-up resistors (R16..R19) on the output of the otpo-isolators so that I could use more of the Arduino analog inputs.  I also used the built-in I2C interface in the ATMega328P microcontroller for communication with an Adafruit LCD display and key buttons as well as a real time clock.  This required that I moved the control of the RS-485 transmit driver to another output.
 
 
