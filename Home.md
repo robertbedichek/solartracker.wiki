@@ -7,7 +7,7 @@ The system is composed of a set of solar panels mounted on a movable frame that 
 
 An Arduino controller controls the hydraulic motor and the check valve in order to position the panels.  It takes in a number of inputs:
 
-* Panel position, via a draw-string position sensor that generates a DC voltage in the range of zero to five volts.
+* Panel position, via a [draw-string position sensor](https://github.com/robertbedichek/solartracker/blob/main/draw_wire_sensor_1.png) that generates a DC voltage in the range of zero to five volts.
 * Sun angle sensor, which is pair of tiny solar panels that each generate DC voltages in the range of zero to five volts.
 * System voltage, in the range of 8..13V
 * Battery pack temperature using this [temperature sensor](https://learn.adafruit.com/tmp36-temperature-sensor)
