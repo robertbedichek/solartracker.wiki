@@ -19,4 +19,8 @@ All of these values are encoded as DC voltages that are fed to Arduino A/D input
 
 (![Temperature sensor](https://learn.adafruit.com/tmp36-temperature-sensor))
 
+This is a manual way to make the panels go up and down without needing the Arduino controller working:
+
+![Manual-control pendant](https://github.com/robertbedichek/solartracker/blob/main/contactor_wiring_diagram.pdf)
+
 
