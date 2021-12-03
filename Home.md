@@ -5,7 +5,7 @@ This system moves solar panels to keep them pointed at the sun, to maximize sola
 
 The system is composed of a set of solar panels mounted on a movable frame that moves to track the sun.  The movable frame is connected a fixed frame through a set of hinges.  The fixed frame is bolted to a roof.  A double-acting hydraulic piston connects to the two frames and and controls the angle formed between the frames.  A DC motor drives a hydraulic pump that generates hydraulic pressure on one or the other of the piston's ports, depending on the polarity of the voltage applied to the motor.  In addition, there is a check valve on the "go up" hydraulic path that serves to keep the panels from falling over time after it is put into some position.  This check valve has a solenoid that, when activated, allows the panels to go down.  A [contactor](https://github.com/robertbedichek/solartracker/blob/main/12%20Volt%20DC%20Reversing%20Solenoid%20For%20Permanent%20Magnet%20Motors%20J%26N%20Electric%20LRW6000%20%7C%20DC%20Relays%20Contactors%20%26%20Solenoids%20%7C%20Re.pdf) routes 4V to the motor.
 
-An Arduino controller controls the hydraulic motor and the check valve in order to position the panels.  It takes in a number of inputs:
+This contactor is controlled by an Arduino controller.  This controller thus controls the hydraulic motor as well as a check valve in order to position the panels.  The controller takes in a number of inputs:
 
 * Panel position, via a [draw-string position sensor](https://github.com/robertbedichek/solartracker/blob/main/draw_wire_sensor_1.png) that generates a DC voltage in the range of zero to five volts.
 * Sun angle sensor, which is pair of tiny solar panels that each generate DC voltages in the range of zero to five volts.
