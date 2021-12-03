@@ -18,6 +18,8 @@ All of these values are encoded as DC voltages that are fed to Arduino A/D input
 
 [This is the Arduino control program](https://github.com/robertbedichek/solartracker/blob/main/SolarTracker.ino)
 
+[This is a picture of the controller](https://github.com/robertbedichek/solartracker/blob/main/solar_tracker_controller_on_bench_close_up_nov15_2021.jpg)
+
 The power comes from a tapped asymmetrical 3S lithium-ion pack built with 28 [LG 18650 cells](https://github.com/robertbedichek/solartracker/blob/main/LG_18650_specification.pdf).  The first stage has 20 cells in parallel and the second and third stages have four cells each.  The first stage generates the 4V power for the hydraulic motor and the combination all all three stages generates the 12 volts used by everything else (the Arduino, the contactor's control inputs, wind speed sensor, etc.).
 
 
