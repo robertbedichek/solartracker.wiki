@@ -10,17 +10,16 @@ An Arduino controller controls the hydraulic motor and the check valve in order 
 * Panel position, via a draw-string position sensor that generates a DC voltage in the range of zero to five volts.
 * Sun angle sensor, which is pair of tiny solar panels that each generate DC voltages in the range of zero to five volts.
 * System voltage, in the range of 8..13V
-* Battery pack temperature
+* Battery pack temperature using this [temperature sensor](https://learn.adafruit.com/tmp36-temperature-sensor)
 * Wind speed sensor, which generates a DC voltage in the range of 0.4 to 2 volts.
 * Motor current, which is in the range of zero to 90 amps
 
 All of these values are encoded as DC voltages that are fed to Arduino A/D inputs.
 
 
-(![Temperature sensor](https://learn.adafruit.com/tmp36-temperature-sensor))
 
-This is a manual way to make the panels go up and down without needing the Arduino controller working:
 
-![Manual-control pendant](https://github.com/robertbedichek/solartracker/blob/main/contactor_wiring_diagram.pdf)
+This is a manual way to make the panels go up and down without needing the Arduino controller working using this
+[manual-control pendant](https://github.com/robertbedichek/solartracker/blob/main/contactor_wiring_diagram.pdf)
 
 
