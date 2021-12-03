@@ -16,7 +16,7 @@ An Arduino controller controls the hydraulic motor and the check valve in order 
 
 All of these values are encoded as DC voltages that are fed to Arduino A/D inputs.  This is the [Arudino](https://github.com/robertbedichek/solartracker/blob/main/KTA-223%20Manual%20v15.pdf)
 
-The power comes from a tapped asymmetrical 3S lithium-ion pack built with 28 LG 18650 cells.  The first stage has 20 cells in parallel and the second and third stages have four cells each.  The first stage generates the 4V power for the hydraulic motor and the combination all all three stages generates the 12 volts used by everything else (the Arduino, the contactor's control inputs, wind speed sensor, etc.).
+The power comes from a tapped asymmetrical 3S lithium-ion pack built with 28 [LG 18650 cells](https://github.com/robertbedichek/solartracker/blob/main/LG_18650_specification.pdf).  The first stage has 20 cells in parallel and the second and third stages have four cells each.  The first stage generates the 4V power for the hydraulic motor and the combination all all three stages generates the 12 volts used by everything else (the Arduino, the contactor's control inputs, wind speed sensor, etc.).
 
 
 
