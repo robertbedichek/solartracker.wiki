@@ -11,7 +11,7 @@ This contactor is controlled by an Arduino controller.  This controller thus con
 * Sun angle sensor, which is pair of tiny solar panels that each generate DC voltages in the range of zero to five volts.
 * System voltage, in the range of 8..13V
 * Battery pack temperature using this [temperature sensor](https://learn.adafruit.com/tmp36-temperature-sensor)
-* Wind speed sensor, which generates a DC voltage in the range of 0.4 to 2 volts.
+* [Wind speed sensor](https://github.com/robertbedichek/solartracker/blob/main/anemometer.pdf), which generates a DC voltage in the range of 0.4 to 2 volts.
 * [Motor current sensor](https://github.com/robertbedichek/solartracker/blob/main/DC%20Voltage%20and%20Current%20Sense%20PCB%20with%20Analog%20Output.pdf), which is in the range of zero to 90 amps
 
 All of these values are encoded as DC voltages that are fed to Arduino A/D inputs.  This is the [Arudino controller, the model KTA-223v3 from Ocean Controls](https://github.com/robertbedichek/solartracker/blob/main/KTA-223%20Manual%20v15.pdf)
