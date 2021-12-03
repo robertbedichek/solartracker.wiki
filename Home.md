@@ -28,4 +28,9 @@ There is manual control to allow one to make the panels go up and down without n
 
 In order to make the controller work, I modified the [Ocean Controls circuit board](https://github.com/robertbedichek/solartracker/blob/main/KTA-223v3_sch.pdf).  I removed the four pull-up resistors (R16..R19) on the output of the otpo-isolators so that I could use more of the Arduino analog inputs.  I also used the built-in I2C interface in the [ATMega328P microcontroller](https://github.com/robertbedichek/solartracker/blob/main/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf) for communication with an Adafruit LCD display and key buttons as well as a real time clock.  This required that I moved the control of the RS-485 transmit driver to another output.
 
+## History and motivation
+
+In 2009 I had a new \MIG welder, was installing some solar panels, and had never done anything with hydraulics.  So I built a solar tracker with aluminum rectangular tubing, a hydraulic pump, piston.  I had it controlled by a Mac Mini, using cron scripts driving Phidgets relay boards.  That worked for a few years, but then the panels would not stay up.  In 2021, I resolved to reengineer the system to solve the panel-position problem and to make it independent of an external system like the Mac (though the Mac had been rock solid in its control of this and many other things).  I also had a box of Arduinos and thought that such a controller was good match for the problem, not too powerful, complex, or power hungry.  I picked the Ocean Controls KTA-223v3, which I had purchased ten years prior but had never used.  I had never built a lithium-ion pack and I had 100 18650s that I had bought two years prior, so I built a pack using a spot welder that I jointly own with another builder.  And although I had used git for years at work, I had never made significant use of GitHub, so that was another opportunity to do things in a more modern and maintainable way.
+ 
+
 
