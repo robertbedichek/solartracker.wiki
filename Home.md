@@ -7,11 +7,11 @@ This system moves solar panels to keep them pointed at the sun, to maximize sola
 
 In this picture you can see the DC motor that turns a hydraulic pump.  This pump is connected to a double-acting piston that drives the movable part of the system up and down.  When installed on a roof, the movable part has four 420 watt solar panels.  A controller turns on the hydraulic pump to drive the panels up or down, to track the sun. The controller is an [Arudino controller, the model KTA-223v3 from Ocean Controls](https://github.com/robertbedichek/solartracker/blob/main/KTA-223%20Manual%20v15.pdf).  
 
-[This is the code that the controller runs](https://github.com/robertbedichek/solartracker/blob/main/SolarTracker.ino)
+[Controller's Arduino Sketch (the C source code)](https://github.com/robertbedichek/solartracker/blob/main/SolarTracker.ino)
 
 Here is the controller with the battery pack, contactor, and other electronics on a work bench:
 
-<img src="https://github.com/robertbedichek/solartracker/blob/main/solar_tracker_controller_on_bench_close_up_nov15_2021.jpg" border="10" alt="controller" height=30% width=30%>
+<img src="https://github.com/robertbedichek/solartracker/blob/main/solar_tracker_controller_on_bench_close_up_nov15_2021.jpg" border="10" alt="controller" height=50% width=50%>
 
 
 ## History and motivation
