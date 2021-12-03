@@ -7,7 +7,7 @@ The system is composed of a set of solar panels mounted on a movable frame that 
 
 This contactor is controlled by an Arduino controller.  This controller thus controls the hydraulic motor as well as a check valve in order to position the panels.  The controller takes in a number of inputs:
 
-* Panel position, via a [draw-string position sensor](https://github.com/robertbedichek/solartracker/blob/main/draw_wire_sensor_1.png)  [draw-wire cont.](https://github.com/robertbedichek/solartracker/blob/main/draw_wire_sensor_2.png) that generates a DC voltage in the range of zero to five volts.
+* Panel position, via a [draw-string position sensor](https://github.com/robertbedichek/solartracker/blob/main/draw_wire_sensor_1.png),   [draw-wire page 2](https://github.com/robertbedichek/solartracker/blob/main/draw_wire_sensor_2.png) that generates a DC voltage in the range of zero to five volts.
 * Sun angle sensor, which is pair of tiny solar panels that each generate DC voltages in the range of zero to five volts.
 * System voltage, in the range of 8..13V
 * Battery pack temperature using this [temperature sensor](https://learn.adafruit.com/tmp36-temperature-sensor)
@@ -20,7 +20,7 @@ All of these values are encoded as DC voltages that are fed to Arduino A/D input
 
 [This is a picture of the controller](https://github.com/robertbedichek/solartracker/blob/main/solar_tracker_controller_on_bench_close_up_nov15_2021.jpg)
 
-The power comes from a tapped asymmetrical 3S lithium-ion pack built with 28 [LG 18650 cells](https://github.com/robertbedichek/solartracker/blob/main/LG_18650_specification.pdf).  The first stage has 20 cells in parallel and the second and third stages have four cells each.  The first stage generates the 4V power for the hydraulic motor and the combination all all three stages generates the 12 volts used by everything else (the Arduino, the contactor's control inputs, wind speed sensor, etc.). A [BMC](https://github.com/robertbedichek/solartracker/blob/main/BMS_image1.png) [BMC-page2](https://github.com/robertbedichek/solartracker/blob/main/BMS_image2.png) controls and protects the battery pack.
+The power comes from a tapped asymmetrical 3S lithium-ion pack built with 28 [LG 18650 cells](https://github.com/robertbedichek/solartracker/blob/main/LG_18650_specification.pdf).  The first stage has 20 cells in parallel and the second and third stages have four cells each.  The first stage generates the 4V power for the hydraulic motor and the combination all all three stages generates the 12 volts used by everything else (the Arduino, the contactor's control inputs, wind speed sensor, etc.). A [BMC](https://github.com/robertbedichek/solartracker/blob/main/BMS_image1.png),  [BMC-page2](https://github.com/robertbedichek/solartracker/blob/main/BMS_image2.png) controls and protects the battery pack.
 
 
 There is manual control to allow one to make the panels go up and down without needing the Arduino controller to be working.  This manual control uses this
