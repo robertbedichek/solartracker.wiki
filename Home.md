@@ -23,6 +23,8 @@ The power comes from a tapped asymmetrical 3S lithium-ion pack built with 28 [LG
 
 
 This is a manual way to make the panels go up and down without needing the Arduino controller working using this
-[manual-control pendant](https://github.com/robertbedichek/solartracker/blob/main/contactor_wiring_diagram.pdf)
+[manual-control pendant](https://github.com/robertbedichek/solartracker/blob/main/contactor_wiring_diagram.pdf).  The manual control directly drives the 12V inputs of the contactor, in parallel with the signals coming from the controller.
+
+In order to make the controller work, I modified the [Ocean Controls](https://github.com/robertbedichek/solartracker/blob/main/KTA-223v3_sch.pdf) circuit board.  I removed the four pull-up resistors on the output of the otpo-isolators so that I could use more of the Arduino analog inputs.  I also used the built-in I2C interface in the ATMega328P microcontroller for communication with an Adafruit LCD display and key buttons as well as a real time clock.  This required that I moved the control of the RS-485 transmit driver to another output.
 
 
