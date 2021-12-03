@@ -16,6 +16,7 @@ An Arduino controller controls the hydraulic motor and the check valve in order 
 
 All of these values are encoded as DC voltages that are fed to Arduino A/D inputs.
 
-(https://learn.adafruit.com/tmp36-temperature-sensor)
+
+![Temperature sensor](https://learn.adafruit.com/tmp36-temperature-sensor)
 
 
