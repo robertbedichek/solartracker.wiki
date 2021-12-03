@@ -3,7 +3,7 @@
 
 This system moves solar panels to keep them pointed at the sun, to maximize solar power generation.
 
-The system is composed of a set of solar panels mounted on a movable frame that moves to track the sun.  The movable frame is connected a fixed frame through a set of hinges.  The fixed frame is bolted to a roof.  A double-acting hydraulic piston connects to the two frames and and controls the angle formed between the frames.  A DC motor drives a hydraulic pump that generates hydraulic pressure on one or the other of the piston's ports, depending on the polarity of the voltage applied to the motor.  In addition, there is a check valve on the "go up" hydraulic path that serves to keep the panels from falling over time after it is put into some position.  This check valve has a solenoid that, when activated, allows the panels to go down.
+The system is composed of a set of solar panels mounted on a movable frame that moves to track the sun.  The movable frame is connected a fixed frame through a set of hinges.  The fixed frame is bolted to a roof.  A double-acting hydraulic piston connects to the two frames and and controls the angle formed between the frames.  A DC motor drives a hydraulic pump that generates hydraulic pressure on one or the other of the piston's ports, depending on the polarity of the voltage applied to the motor.  In addition, there is a check valve on the "go up" hydraulic path that serves to keep the panels from falling over time after it is put into some position.  This check valve has a solenoid that, when activated, allows the panels to go down.  A [contactor](https://github.com/robertbedichek/solartracker/blob/main/12%20Volt%20DC%20Reversing%20Solenoid%20For%20Permanent%20Magnet%20Motors%20J%26N%20Electric%20LRW6000%20%7C%20DC%20Relays%20Contactors%20%26%20Solenoids%20%7C%20Re.pdf) routes 4V to the motor.
 
 An Arduino controller controls the hydraulic motor and the check valve in order to position the panels.  It takes in a number of inputs:
 
@@ -15,6 +15,9 @@ An Arduino controller controls the hydraulic motor and the check valve in order 
 * Motor current, which is in the range of zero to 90 amps
 
 All of these values are encoded as DC voltages that are fed to Arduino A/D inputs.  This is the [Arudino](https://github.com/robertbedichek/solartracker/blob/main/KTA-223%20Manual%20v15.pdf)
+
+The power comes from a tapped asymmetrical 3S lithium-ion pack built with 28 LG 18650 cells.  The first stage has 20 cells in parallel and the second and third stages have four cells each.  The first stage generates the 4V power for the hydraulic motor and the combination all all three stages generates the 12 volts used by everything else (the Arduino, the contactor's control inputs, wind speed sensor, etc.).
+
 
 
 
