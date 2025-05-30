@@ -1,7 +1,12 @@
 # Hydraulically-Operated Solar Tracker
 ## Overview
 
-This system moves solar panels to keep them pointed at the sun, to maximize solar power generation.  Here is a picture of the hydraulic part of the system before being mounted on a roof.
+This system moves solar panels to keep them pointed at the sun, to maximize solar power generation.  
+
+
+## History As of December 2021
+
+Here is a picture of the hydraulic part of the system before being mounted on a roof.
 
  <img src="https://github.com/robertbedichek/solartracker/blob/main/hydraulic_motor_pump_in_garage.jpeg" border="10" alt="hydraulics" height=40% width=40%>
 
@@ -14,7 +19,7 @@ Here is the controller with the battery pack, contactor, and other electronics o
 <img src="https://github.com/robertbedichek/solartracker/blob/main/solar_tracker_controller_on_bench_close_up_nov15_2021.jpg" border="10" alt="controller" height=60% width=60%>
 
 
-## History and motivation
+## Earlier History and motivation
 
 In 2009 I had a new MIG welder, was installing some solar panels, and had never done anything with hydraulics.  I built a solar tracker with aluminum rectangular tubing, a hydraulic pump, a hydraulic piston.  I did this to get better at welding aluminum, learn something about hydraulics, and have some fun.  I had it controlled by a Mac Mini, using cron scripts driving Phidgets relay boards.  That worked for a few years, but in time the panels would not stay up.  In 2021, I resolved to reengineer the system to solve the problem of the movable part not staying up and to make it independent of an external system like the Mac (though the Mac had been rock solid in its control of this and many other things).  I also had a box of Arduinos and thought that such a controller was good match for the problem, not too powerful, complex, or power hungry.  I picked the Ocean Controls KTA-223v3, which I had purchased ten years prior but had never used.  I had never built a lithium-ion pack and I had 100 18650s that I had bought two years prior, so I built a pack using a spot welder that I jointly own with another builder.  And although I had used git for years at work, I had never made significant use of GitHub, so that was another opportunity to do things in a more modern and maintainable way.
 
