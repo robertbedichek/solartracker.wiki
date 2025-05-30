@@ -2,6 +2,7 @@
 ## Overview
 
 This system moves solar panels to keep them pointed at the sun, to maximize solar power generation.  
+<img width="1323" alt="image" src="https://github.com/user-attachments/assets/c4991dd9-38ab-473d-b11d-bcb747e8859a" />
 
 
 ## History As of December 2021
