@@ -1,7 +1,7 @@
 # Hydraulically-Operated Solar Tracker
 ## Overview
 
-This system moves solar panels to keep them pointed at the sun, to maximize solar power generation.  The movable frame holding the panels is connected a fixed frame through a set of conventional stainless steel hinges.  The fixed frame is bolted to a roof.  A double-acting hydraulic piston connects to the two frames and and controls the angle formed between the frames.  A DC motor drives a hydraulic pump that generates hydraulic pressure that drives the panels upwards.  In addition, there is a check valve on the "go up" hydraulic path that serves to keep the panels from falling over time after it is put into some position.  This check valve has a solenoid that, when activated, allows the panels to go down.  
+This system moves solar panels to keep them pointed at the sun, to maximize solar power generation.  The movable frame holding the panels is connected a fixed frame through a set of conventional stainless steel hinges.  The fixed frame is bolted to a roof.  A hydraulic piston connects to the two frames and controls the angle formed between the frames.  
 
 <img width="1323" alt="image" src="https://github.com/user-attachments/assets/c4991dd9-38ab-473d-b11d-bcb747e8859a" />
 
@@ -11,11 +11,11 @@ This shot is from the underside of panels, showing hydraulic piston extended, En
 
 ## System Description (circa April 2026)
 
-Here is a picture (December 2021) of the hydraulic part of the system before being reinstalled.  
+Here is a picture (December 2021) of the hydraulic part of the system before being reinstalled on a roof.  
 
  <img src="https://github.com/robertbedichek/solartracker/blob/main/hydraulic_motor_pump_in_garage.jpeg" border="10" alt="hydraulics" height=40% width=40%>
 
-In this picture you can see the DC motor that turns a hydraulic pump.  This pump is connected to a double-acting piston that drives the movable part of the system up.  After installed on the roof, the movable part has four 420 watt solar panels affixed to it.  A controller turns on the hydraulic pump to drive the panels up. The controller is an Arudino, the Sparkfun Redboard.
+In this picture you can see the DC motor that turns the hydraulic pump.  This pump is connected to a hydraulic piston that drives the movable part of the system up.  A controller turns on the hydraulic pump to drive the panels up. The controller is an Arudino, the Sparkfun Redboard.
 
 The controller has three analog inputs that measure in the range of zero to 5VDC:
 
