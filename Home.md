@@ -8,11 +8,6 @@ This shot is from the underside of panels, showing hydraulic piston extended, En
 
 <img width="855" alt="image" src="https://github.com/user-attachments/assets/c338e238-692d-427f-b30a-029c22a0dc4a" />
 
-Close up of the controller:
-
-<img width="1038" alt="image" src="https://github.com/user-attachments/assets/dfc23f55-6a29-43f0-b516-807c63fe9ba0" />
-
-
 ## System Description (circa April 2026)
 
 Here is a picture (December 2021) of the hydraulic part of the system before being reinstalled.  
