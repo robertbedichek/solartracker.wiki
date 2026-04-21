@@ -1,4 +1,4 @@
-![alt](url)# Hydraulically-Operated Solar Tracker
+# Hydraulically-Operated Solar Tracker
 ## Overview
 
 This system moves solar panels to keep them pointed at the sun, to maximize solar power generation.  
@@ -42,7 +42,7 @@ Here is a picture of an older version of the the controller with a battery pack,
 
 The battery pack proved problematic, so I removed it and substituted the 100A power supply.  Much simpler and I no longer has to worry about thermal runaway in the battery, keep the battery charge-balanced, measuring its temperature, etc.  
 
-This version of the controller also used a 500A contractor to control the polarity of the power delivered to the hydraulic motor.  In one polarity, the pump would extend the panels and in the other, the panels would retract.  However, this relay failed and I decided to simplify the design by connecting the 100A power supply directly to the motor (through a shunt, for measuring motor current).  The idea was to simplify the design and this worked.  I no longer needed the contractor, so didn't have to worry about another one failing.  It also meant that I didn't need two low-current relays to control the contractor and I didn't need the Arduino code to control those relays.  Instead I just turned on the big motor power supply when I wanted the panels to go up and the small solenoid supply when I wanted the panels to gently retract (letting gravity do the work).
+This version of the controller also used a 500A contactor (common name for a relay that switches large currents) to control the polarity of the power delivered to the hydraulic motor.  In one polarity, the pump would extend the panels and in the other, the panels would retract.  However, this relay failed and I decided to simplify the design by connecting the 100A power supply directly to the motor (through a shunt, for measuring motor current).  The idea was to simplify the design and this worked.  I no longer needed the contactor, so didn't have to worry about another one failing.  It also meant that I didn't need two low-current relays to control the contractor and I didn't need the Arduino code to control those relays.  Instead I just turned on the big motor power supply when I wanted the panels to go up and the small solenoid supply when I wanted the panels to gently retract (letting gravity do the work).
 
 ## Earlier History and motivation
 
