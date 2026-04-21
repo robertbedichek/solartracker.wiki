@@ -4,5 +4,5 @@
 - [[Home]]
 - [[System Description]]
 - [[Performance Monitoring]]
+- [[Bill of Materials]]
 - [[History]]
-- [[Bill Of Materials]]
