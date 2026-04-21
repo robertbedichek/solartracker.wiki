@@ -10,6 +10,11 @@ Electronics ordered through Amazon:
 * Hall Effect Current Transducer QNHCK2-16 DC 10A 2.5V 2V ct clamp Current Transformer Split core Current Sensor(10A,2.5V 2V)
 * ALITOVE 12V 5A 60W Power Supply Adapter Universal Regulated Switching Transformer  (two of these)
 * 12V 100A 1200W DC Switching Power Supply Adapter PSU AC-DC 12V
+* DriverGenius NT50 USB 2.0 Ethernet Extender Over Cat5e/Cat6/CAT7 - USB Network RJ45 Extender
+* Miniature toggle switch
+* TUOFENG 24 awg Wire Solid Core Hookup Wires-6 Different Colored Jumper Wire 
+* TUOFENG 18 awg Solid Wire-18 Gauge Tinned Copper Wire, PVC (OD: 1.88 mm) -6 Different Colored
+* MILAPEAK Terminal Block and Strip - 12pcs (6 Sets) 8 Positions Dual Row 600V 15A Screw Terminal Strip Blocks with Cover
 
 ### Hydraulics (I did not use every fitting in the list below)
 
@@ -27,10 +32,12 @@ Ordered 2009:
 
 Ordered 2021:
 
-* 2 9-6901-8-4. SAE 8M x 1/4 NPTF 90 SWIVEL. $ 10.00
-* 2 9-6405-8-4.  SAE 8M x 1/4 NPTF ADAPTER. $ 5.60
-* 2 9-5406-6-4. 3/8 NPT TO 1/4 NPT BUSHING. $ 2.30
-* 1 9-5112-NC.   HYDRA FORCE 12 VDC N.C. SOLENOID VALVE. $ 65.95
-* 1 6352012 HYDRA FORCE 12 VDC COIL (WIRE LEADS). $ 0.00
-* 1 9-7024280 HYDRA FORCE SAE 8 ORING BODY. $ 0.00
-* 1 9-SV10-22-0-N-00 HYDRA FORCE N.C. CARTRIDGE. $ 0.00
+*   2 9-6901-8-4            SAE 8M x 1/4 NPTF 90 SWIVEL                $ 10.00
+*   2 9-6405-8-4            SAE 8M x 1/4 NPTF ADAPTER.                  $ 5.60
+*   2 9-5406-6-4            3/8 NPT TO 1/4 NPT BUSHING                  $ 2.30
+*   1 9-5112-NC             HYDRA FORCE 12 VDC N.C. SOLENOID VALVE.    $ 65.95
+*   1 6352012               HYDRA FORCE 12 VDC COIL (WIRE LEADS).       $ 0.00
+*   1 9-7024280             HYDRA FORCE SAE 8 ORING BODY                $ 0.00
+*   1 9-SV10-22-0-N-00      HYDRA FORCE N.C. CARTRIDGE                  $ 0.00
+
+Enclosure made from 1/4" Plexiglass ordered from Port Plastics
