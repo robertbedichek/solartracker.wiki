@@ -1,17 +1,17 @@
 # Hydraulically-Operated Solar Tracker
 ## Overview
 
-This system moves solar panels to keep them pointed at the sun, to maximize solar power generation.  The movable frame holding the panels is connected a fixed frame through a set of conventional stainless steel hinges.  The fixed frame is bolted to a roof.  A hydraulic piston connects to the two frames and controls the angle formed between the frames.  
+This system moves solar panels to keep them pointed at the sun.  The movable frame holding the panels is connected to a fixed frame through stainless steel hinges.  The fixed frame is bolted to the roof.  A hydraulic piston connects to the two frames and controls the angle formed between the frames.  
 
 <img width="1323" alt="image" src="https://github.com/user-attachments/assets/c4991dd9-38ab-473d-b11d-bcb747e8859a" />
 
-This shot is from the underside of panels, showing hydraulic piston extended, Enphase micro inverters on the back of the LG Neon panels.
+This shows the hydraulic piston extended and the Enphase IQ7 micro inverters on the back of the LG Neon panels.
 
 <img width="855" alt="image" src="https://github.com/user-attachments/assets/c338e238-692d-427f-b30a-029c22a0dc4a" />
 
 ## System Description (circa April 2026)
 
-Here is a picture (December 2021) of the hydraulic part of the system before being reinstalled on a roof.  
+This is hydraulic part of the system before installation.
 
  <img src="https://github.com/robertbedichek/solartracker/blob/main/hydraulic_motor_pump_in_garage.jpeg" border="10" alt="hydraulics" height=40% width=40%>
 
@@ -33,6 +33,8 @@ There is manual control to allow one to make the panels go up without needing th
 [manual-control pendant](https://github.com/robertbedichek/solartracker/blob/main/contactor_wiring_diagram.pdf).  The manual control directly drives the SSR that gates power to the motor power supply, in parallel with the signals coming from the controller.
 
 A limit switch that is normally-closed also gates power to the motor power supply SSR.  When the panels reach their highest position, the limit switch opens, the SSR is unpowered, and thus the motor power supply is unpowered.  Neither the Arduino nor the manual controls can override this limit switch.
+
+The Arduino controller is connected to an M3 Mac mini via USB extenders.  The USB extenders are connected to each other via CAT-5 cable (the same as Ethernet).  The Mac mini host runs the Arudino IDE and thus the Arduino can be reprogrammed in situ.  The Arudino also emits telemetry that the Mac mini parses and sends on to a server that allows viewing of ([summary performance information](https://bedichek.org/home/).
 
 [Click here to see the Arduino Sketch (the C source code) that has the controller's operational logic](https://github.com/robertbedichek/solartracker/blob/main/SolarTracker.ino)
 
