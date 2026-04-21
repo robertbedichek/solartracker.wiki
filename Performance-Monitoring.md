@@ -1,5 +1,5 @@
 
-It was important to me to be able to conveniently monitor the performance of this system.  To that end, every so often, the Arduino emits text over its USB serial link like this:
+It was important to me to be able to conveniently monitor the performance of this system.  This section describes how that is done, from the Arduino controller to the web server.  Every so often, the Arduino emits text over its USB serial link like this:
 
 ```
 # Date     Time     Md Pos  Amps UpL Dnl GUp GDn Sol Mot PV Amps
@@ -25,6 +25,12 @@ It was important to me to be able to conveniently monitor the performance of thi
 2026-04-21 15:03:57 1  327    0   1   0   0   0   0   0   1.7
 ```
 
-These lines of telemetry text are received by the Arduino's host computer, an Apple Mac mini.  See [`read_time_and_sensor_inputs_callback()` in solartracker.ino](https://github.com/robertbedichek/solartracker/blob/main/solartracker.ino) to see how these lines are generated
+The first two fields are the date and time of the sample.  Next is the operating mode of the tracker (0 for "no panel movement" and 1 for "normal tracking".  The next two fields are the panel position and the number of amps the motor is consuming (if it is on).  The next six fields are booleans: panels-at-upper-limit, panels-at-lower-limit, panels-going-up, panels-going-down, solenoid-on, motor-on.  The last field is the DC current of one of the panels.
 
-The Mac mini parses this output and forwards well-formed lines via ssh to bedichek.org where they are appended to a text file "solar tracker.txt".  This file is then reference by Javascript to generate [graphs](https://bedichek.org/home/).
+In the example above, we can see that the panel position drifted down from 301 to 294 over 36 minutes, a lift event triggered, position jumps to 327, the controller stops because upper limit was reached. 
+
+These lines of telemetry text are received by the Arduino's host computer, an Apple Mac mini.  See [`read_time_and_sensor_inputs_callback()` in solartracker.ino](https://github.com/robertbedichek/solartracker/blob/main/solartracker.ino) to see how these lines are generated.
+
+The Mac mini parses this output and forwards well-formed lines (ones with the right number of fields and valid date and time fields) via ssh to bedichek.org where they are appended to a text file "solartracker.txt".  This file is then referenced by Javascript to generate [graphs](https://bedichek.org/home/).  If the Mac mini receives a telemetry line with a date and time that is not within a few seconds of the current date and time, it sends messages to the Arduino to reset the date and time.
+
+Lines that start with a hash mark (e.g., "# lift") are comments helpful to the reader of the raw telemetry file, but are treated as comments by the JavaScript that creates the graphs.
