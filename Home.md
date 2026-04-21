@@ -11,7 +11,7 @@ This shows the hydraulic piston extended and the Enphase IQ7 micro inverters on 
 
 [[System Description]]
 
-[[System Performance]]
+[[Performance Monitoring]]
 
 [[History]]
 
