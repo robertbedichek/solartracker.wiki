@@ -1,4 +1,4 @@
-# Hydraulically-Operated Solar Tracker
+![alt](url)# Hydraulically-Operated Solar Tracker
 ## Overview
 
 This system moves solar panels to keep them pointed at the sun, to maximize solar power generation.  
@@ -17,7 +17,9 @@ Close up of the controller:
 
 Here is a picture (December 2021) of the hydraulic part of the system before being reinstalled.  
 
- <img src="https://github.com/robertbedichek/solartracker/blob/main/hydraulic_motor_pump_in_garage.jpeg" border="10" alt="hydraulics" height=40% width=40%>
+ <img src="https://github.com/robertbedic
+<img width="4284" height="5712" alt="IMG_1165" src="https://github.com/user-attachments/assets/93a5784f-1097-465c-b2bf-6d3744c57a8e" />
+hek/solartracker/blob/main/hydraulic_motor_pump_in_garage.jpeg" border="10" alt="hydraulics" height=40% width=40%>
 
 In this picture you can see the DC motor that turns a hydraulic pump.  This pump is connected to a double-acting piston that drives the movable part of the system up.  After installed on the roof, the movable part has four 420 watt solar panels affixed to it.  A controller turns on the hydraulic pump to drive the panels up. The controller is an Arudino, the Sparkfun Redboard.
 
