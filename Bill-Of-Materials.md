@@ -5,12 +5,16 @@ Electronics ordered through Amazon:
 
 * Sparkfun Redboard Plus Qwiic
 * Gikfun Screw Shield Expansion Board for Arduino UNO R3 EK7007]
+* CALT 1000mm Draw Wire Encoder Sensor 0-5V Analog Output
+* 7.5 milli-ohm current shunt capable of dissipating heat from passing 100A for a few seconds (75 watts)
 * HiLetgo SSR-25DA 25A 250V Solid State Relay Module
 * HiLetgo SSR-40DA 40A 250V Solid State Relay Module
 * Hall Effect Current Transducer QNHCK2-16 DC 10A 2.5V 2V ct clamp Current Transformer Split core Current Sensor(10A,2.5V 2V)
 * ALITOVE 12V 5A 60W Power Supply Adapter Universal Regulated Switching Transformer  (two of these)
 * 12V 100A 1200W DC Switching Power Supply Adapter PSU AC-DC 12V
 * DriverGenius NT50 USB 2.0 Ethernet Extender Over Cat5e/Cat6/CAT7 - USB Network RJ45 Extender
+* (3) 1k resistors (for low-pass signal filters on analog inputs)
+* (3) 100 nF ceramic (low ESR) capacitors (for low-pass signal filters on analog inputs)
 * Miniature toggle switch
 * TUOFENG 24 awg Wire Solid Core Hookup Wires-6 Different Colored Jumper Wire 
 * TUOFENG 18 awg Solid Wire-18 Gauge Tinned Copper Wire, PVC (OD: 1.88 mm) -6 Different Colored
