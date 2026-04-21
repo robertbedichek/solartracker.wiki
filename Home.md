@@ -17,9 +17,10 @@ Close up of the controller:
 
 Here is a picture (December 2021) of the hydraulic part of the system before being reinstalled.  
 
- <img src="https://github.com/robertbedic
+
 <img width="4284" height="5712" alt="IMG_1165" src="https://github.com/user-attachments/assets/93a5784f-1097-465c-b2bf-6d3744c57a8e" />
-hek/solartracker/blob/main/hydraulic_motor_pump_in_garage.jpeg" border="10" alt="hydraulics" height=40% width=40%>
+
+ <img src="https://github.com/robertbedichek/solartracker/blob/main/hydraulic_motor_pump_in_garage.jpeg" border="10" alt="hydraulics" height=40% width=40%>
 
 In this picture you can see the DC motor that turns a hydraulic pump.  This pump is connected to a double-acting piston that drives the movable part of the system up.  After installed on the roof, the movable part has four 420 watt solar panels affixed to it.  A controller turns on the hydraulic pump to drive the panels up. The controller is an Arudino, the Sparkfun Redboard.
 
@@ -76,9 +77,6 @@ There is manual control to allow one to make the panels go up and down without n
 
 In order to make the controller work, I modified the [Ocean Controls circuit board](https://github.com/robertbedichek/solartracker/blob/main/KTA-223v3_sch.pdf).  I removed the four pull-up resistors (R16..R19) on the output of the otpo-isolators so that I could use more of the Arduino analog inputs.  I also used the built-in I2C interface in the [ATMega328P microcontroller](https://github.com/robertbedichek/solartracker/blob/main/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf) for communication with an Adafruit LCD display and key buttons as well as a real time clock.  This required that I moved the control of the RS-485 transmit driver to another output.
 
-## Current status
 
-As of December 3, 2021, the project is still in my garage.  It needs a little soldering, a little coding, a weather-proof box for the electronics, and the mounting rails affixed to the movable frame.
- 
 
 
