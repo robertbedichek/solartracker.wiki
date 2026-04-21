@@ -2,7 +2,7 @@
 ### Solar Tracker
 
 - [[Home]]
-- [[System Architecture]]
+- [[System Description]]
 - [[System Performance]]
 - [[History]]
 - [[Bill Of Materials]]
