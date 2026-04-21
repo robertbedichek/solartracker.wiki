@@ -9,14 +9,7 @@ This shows the hydraulic piston extended and the Enphase IQ7 micro inverters on 
 
 <img width="855" alt="image" src="https://github.com/user-attachments/assets/c338e238-692d-427f-b30a-029c22a0dc4a" />
 
-[[System Description]]
-
-[[Performance Monitoring]]
-
-[[History]]
-
-[[Bill Of Materials]]
-
+See the sidebar for links to pages with more information.
 
 
 
