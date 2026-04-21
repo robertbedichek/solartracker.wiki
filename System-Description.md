@@ -1,7 +1,21 @@
 
 ## System Description (circa April 2026)
 
-This is hydraulic part of the system before installation.
+```mermaid
+flowchart LR
+    Mac[M3 Mac Mini] -- USB over CAT5 --> Ard[Arduino Redboard]
+    Ard -- digital out --> SSR1[Motor SSR]
+    Ard -- digital out --> SSR2[Solenoid SSR]
+    Ard -- analog in --> DW[Draw-wire sensor]
+    Ard -- analog in --> Shunt[Motor shunt sensor]
+    Ard -- analog in --> Hall[Hall current sensor]
+    SSR1 --> PS100[100A 12V supply] --> Motor[Hydraulic motor] --> Pump --> Piston[Cylinder]
+    SSR2 --> PS5[5A 12V supply] --> Sol[Check valve solenoid]
+    LS[Limit switch] -. NC gate .-> SSR1
+    Mac --> Server[bedichek.org telemetry]
+```
+
+This is hydraulic part of the system (before installation).
 
  <img src="https://github.com/robertbedichek/solartracker/blob/main/hydraulic_motor_pump_in_garage.jpeg" border="10" alt="hydraulics" height=40% width=40%>
 
