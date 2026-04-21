@@ -4,7 +4,7 @@
 This system moves solar panels to keep them pointed at the sun, to maximize solar power generation.  
 <img width="1323" alt="image" src="https://github.com/user-attachments/assets/c4991dd9-38ab-473d-b11d-bcb747e8859a" />
 
-Underside of panels, showing hydraulic piston extended, Enphase micro inverters on the back of the LG Neon panels.
+This shot is from the underside of panels, showing hydraulic piston extended, Enphase micro inverters on the back of the LG Neon panels.
 
 <img width="855" alt="image" src="https://github.com/user-attachments/assets/c338e238-692d-427f-b30a-029c22a0dc4a" />
 
@@ -13,20 +13,34 @@ Close up of the controller:
 <img width="1038" alt="image" src="https://github.com/user-attachments/assets/dfc23f55-6a29-43f0-b516-807c63fe9ba0" />
 
 
-## History As of December 2021
+## System Description (circa April 2026)
 
-Here is a picture of the hydraulic part of the system before being mounted on a roof.
+Here is a picture (December 2021) of the hydraulic part of the system before being reinstalled.  
 
  <img src="https://github.com/robertbedichek/solartracker/blob/main/hydraulic_motor_pump_in_garage.jpeg" border="10" alt="hydraulics" height=40% width=40%>
 
-In this picture you can see the DC motor that turns a hydraulic pump.  This pump is connected to a double-acting piston that drives the movable part of the system up and down.  When installed on a roof, the movable part will have four 420 watt solar panels affixed to it.  A controller turns on the hydraulic pump to drive the panels up or down. The controller is an Arudino, the [KTA-223v3 from Ocean Controls](https://github.com/robertbedichek/solartracker/blob/main/KTA-223%20Manual%20v15.pdf).  
+In this picture you can see the DC motor that turns a hydraulic pump.  This pump is connected to a double-acting piston that drives the movable part of the system up.  After installed on the roof, the movable part has four 420 watt solar panels affixed to it.  A controller turns on the hydraulic pump to drive the panels up. The controller is an Arudino, the Sparkfun Redboard.
+
+The controller has three analog inputs that measure in the range of zero to 5VDC:
+
+ * A draw-wire sensor used to determine panel position
+ * A shunt-type current sensor used to measure hydraulic motor current
+ * A Hall effect current sensor that measures one of the PV panel's current
+
+The controller has two digital outputs that each controls an SSR (solid state relay).  These relays gate 240VAC that is delivered to two power supplies.  The first is the motor power supply, which delivers 12VDC at up to 100A to the hydraulic motor.  The second is the solenoid power supply that delivers 12VDC at up to 5A to a solenoid that is fitted to a check valve.  When the hydraulic power supply's SSR is enabled by the Arduino, the 100A power supply is powered and the hydraulic motor drives the panels up.  When the solenoid's SSR is enabled, the solenoid's power supply is powered and the solenoid releases the check valve on the "extend" side of the hydraulic piston.  This allows the panels to slowly retract.
+
 
 [Click here to see the Arduino Sketch (the C source code) that has the controller's operational logic](https://github.com/robertbedichek/solartracker/blob/main/SolarTracker.ino)
 
-Here is the controller with the battery pack, contactor, and other electronics on a work bench:
+## History As of December 2021-March 2026
+
+Here is a picture of an older version of the the controller with a battery pack, contactor, and other electronics on a work bench:
 
 <img src="https://github.com/robertbedichek/solartracker/blob/main/solar_tracker_controller_on_bench_close_up_nov15_2021.jpg" border="10" alt="controller" height=60% width=60%>
 
+The battery pack proved problematic, so I removed it and substituted the 100A power supply.  Much simpler and I no longer has to worry about thermal runaway in the battery, keep the battery charge-balanced, measuring its temperature, etc.  
+
+This version of the controller also used a 500A contractor to control the polarity of the power delivered to the hydraulic motor.  In one polarity, the pump would extend the panels and in the other, the panels would retract.  However, this relay failed and I decided to simplify the design by connecting the 100A power supply directly to the motor (through a shunt, for measuring motor current).  The idea was to simplify the design and this worked.  I no longer needed the contractor, so didn't have to worry about another one failing.  It also meant that I didn't need two low-current relays to control the contractor and I didn't need the Arduino code to control those relays.  Instead I just turned on the big motor power supply when I wanted the panels to go up and the small solenoid supply when I wanted the panels to gently retract (letting gravity do the work).
 
 ## Earlier History and motivation
 
