@@ -9,11 +9,11 @@ This shows the hydraulic piston extended and the Enphase IQ7 micro inverters on 
 
 <img width="855" alt="image" src="https://github.com/user-attachments/assets/c338e238-692d-427f-b30a-029c22a0dc4a" />
 
-View [current performance information here](https://bedichek.org/home/)
-
 [[System Description]]
 
-[[Solar Tracker History]]
+[[System Performance]]
+
+[[History]]
 
 [[Bill Of Materials]]
 
