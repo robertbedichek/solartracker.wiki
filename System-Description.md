@@ -41,3 +41,5 @@ A limit switch that is normally-closed also gates power to the motor power suppl
 The Arduino controller is connected to an M3 Mac mini via USB extenders.  The USB extenders are connected to each other via CAT-5 cable (the same as Ethernet).  The Mac mini host runs the Arduino IDE and thus the Arduino can be reprogrammed in situ.  The Arduino also emits telemetry that the Mac mini parses and sends on to a server that allows viewing of [summary performance information](https://bedichek.org/home/).
 
 [Click here to see the Arduino Sketch (the C source code) that has the controller's operational logic](https://github.com/robertbedichek/solartracker/blob/main/solartracker.ino)
+
+
