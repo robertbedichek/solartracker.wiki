@@ -24,6 +24,10 @@ The controller has three analog inputs that measure in the range of zero to 5VDC
 
 The controller has two digital outputs that each controls an SSR (solid state relay).  These relays gate 240VAC that is delivered to two power supplies.  The first is the motor power supply, which delivers 12VDC at up to 100A to the hydraulic motor.  The second is the solenoid power supply that delivers 12VDC at up to 5A to a solenoid that is fitted to a check valve.  When the hydraulic power supply's SSR is enabled by the Arduino, the 100A power supply is powered and the hydraulic motor drives the panels up.  When the solenoid's SSR is enabled, the solenoid's power supply is powered and the solenoid releases the check valve on the "extend" side of the hydraulic piston.  This allows the panels to slowly retract.
 
+Here is the controller after being slid out from its enclosure:
+
+<img width="1190" height="650" alt="image" src="https://github.com/user-attachments/assets/4d65f0e7-f987-4efc-b5f0-b5bfb6918c85" />
+
 
 [Click here to see the Arduino Sketch (the C source code) that has the controller's operational logic](https://github.com/robertbedichek/solartracker/blob/main/SolarTracker.ino)
 
