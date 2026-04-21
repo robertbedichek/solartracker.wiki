@@ -34,9 +34,9 @@ There is manual control to allow one to make the panels go up without needing th
 
 A limit switch that is normally-closed also gates power to the motor power supply SSR.  When the panels reach their highest position, the limit switch opens, the SSR is unpowered, and thus the motor power supply is unpowered.  Neither the Arduino nor the manual controls can override this limit switch.
 
-The Arduino controller is connected to an M3 Mac mini via USB extenders.  The USB extenders are connected to each other via CAT-5 cable (the same as Ethernet).  The Mac mini host runs the Arudino IDE and thus the Arduino can be reprogrammed in situ.  The Arudino also emits telemetry that the Mac mini parses and sends on to a server that allows viewing of ([summary performance information](https://bedichek.org/home/).
+The Arduino controller is connected to an M3 Mac mini via USB extenders.  The USB extenders are connected to each other via CAT-5 cable (the same as Ethernet).  The Mac mini host runs the Arudino IDE and thus the Arduino can be reprogrammed in situ.  The Arudino also emits telemetry that the Mac mini parses and sends on to a server that allows viewing of [summary performance information](https://bedichek.org/home/).
 
-[Click here to see the Arduino Sketch (the C source code) that has the controller's operational logic](https://github.com/robertbedichek/solartracker/blob/main/SolarTracker.ino)
+[Click here to see the Arduino Sketch (the C source code) that has the controller's operational logic](https://github.com/robertbedichek/solartracker/blob/main/solartracker.ino)
 
 ## History As of December 2021-March 2026
 
