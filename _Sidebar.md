@@ -3,6 +3,6 @@
 
 - [[Home]]
 - [[System Description]]
-- [[System Performance]]
+- [[Performance Monitoring]]
 - [[History]]
 - [[Bill Of Materials]]
