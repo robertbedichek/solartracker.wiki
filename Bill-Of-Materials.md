@@ -37,7 +37,7 @@ Electronics ordered through Amazon:
 
 ***Hydraulics:***
 
-These are the hydraulic components that drive the panels up (via the pump) and hold them in position (via the check valve and solenoid).
+I ordered these from Surplus Center and are the hydraulic components that drive the panels up (via the pump) and hold them in position (via the check valve and solenoid).
 
 Ordered 2009 (and still in use):
 
@@ -69,20 +69,20 @@ Enclosure made from 1/4" Plexiglass ordered from Port Plastics
 
 ***Power production:***
 
-* (4) LG Solar - LG-425QAK-A6 > 425 Watt NeON R Prime Solar Panel, Cello technology - All Black
-* (4) Enphase IQ7A Micro Inverter
-* (1) Enphase IQ Envoy (shared with other IQ7As that are fixed)
+* (4) LG Solar - LG-425QAK-A6 > 425 Watt NeON R Prime Solar Panel, Cello technology - All Black (EcoDirect)
+* (4) Enphase IQ7A Micro Inverter (Tandem Solar Systems)
+* (1) Enphase IQ Envoy (Tandem Solar Systems) (shared with other IQ7As that are fixed)
 
 ***Host computing:***
-* (1) Apple M3 Mac mini (does many things besides receiving telemetry from Arduinos)
+* (1) Apple M3 Mac mini (Apple Inc) (does many things besides receiving telemetry from Arduinos)
 * (1) Virtual machine in DigitalOcean to host web server, store historical data, etc (does other things as well)
 
 ***Mechanical Structure:***
 
-* 1"x1"x0.125" square tubular aluminum 
-* 2"x1"x0.125" rectangular tubular aluminum
-* (4) stainless steel hinges
+* 1"x1"x0.125" square tubular aluminum (local metal supply house)
+* 2"x1"x0.125" rectangular tubular aluminum (local metal supply house)
+* (4) stainless steel hinges (ACE hardware)
 * stainless steel bolts, washers, and nuts
 * Roof jacks for attaching stationary part of frame to the roof
-* Aluminum solar panel mounting rails
-* brackets to clamp solar panels to aluminum rails
+* Aluminum solar panel mounting rails (recycled from someone else's project)
+* brackets to clamp solar panels to aluminum rails (ditto)
