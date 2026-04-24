@@ -1,8 +1,8 @@
 
 It was important to me to be able to conveniently monitor the performance of this system.  This section describes how that is done, from the Arduino controller to the web server.  Here is an example of the end result, a graph over three days of key solar tracker parameters:
 
+<img width="1303" height="449" alt="image" src="https://github.com/user-attachments/assets/ea51843f-d14c-4b90-b2be-bf2806a52f8a" />
 
-<img width="1286" height="420" alt="image" src="https://github.com/user-attachments/assets/26a710ef-153f-496a-a4f1-253219a54630" />
 
 Here is [the live web page](https://bedichek.org/home/).
 
