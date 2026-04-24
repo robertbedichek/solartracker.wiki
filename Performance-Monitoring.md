@@ -52,6 +52,6 @@ These lines of telemetry text are received by the Arduino's host computer, an Ap
 
 The web-server side file, `solartracker.txt`, is then referenced by JavaScript to generate graphs.  If the Mac mini receives a telemetry line with a date and time that is not within a few seconds of the current date and time, it sends messages to the Arduino to reset the date and time via their USB serial connection.
 
-Lines that start with a hash mark (e.g., "# lift") are comments helpful to the reader of the raw telemetry file, but are treated as comments by the JavaScript that creates the graphs.
+Lines that start with a hash mark (e.g., "# lift") are comments helpful to the reader of the raw telemetry file, but are treated as comments by the JavaScript that creates the graphs.  Lines that start with a hash mark and then have the word "alert" (e.g., "# alert ..") trigger a [pushover](https://pushover.net) notification.  I receive these notifications on my iPhone.
 
 Every night, a cron job on the web server host copies the telemetry file to a history directory and then trims the file to have just the last two days of values.  In this way, the file's size is contained and the history is preserved.
