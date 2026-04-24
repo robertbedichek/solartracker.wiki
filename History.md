@@ -42,7 +42,10 @@ I modified the [Ocean Controls circuit board](https://github.com/robertbedichek/
 
 The battery pack proved problematic, so I removed it and substituted the 100A power supply in late 2022.  This change made the controller and its software simpler; I no longer had to worry about thermal runaway in the battery, keeping the battery charge-balanced, measuring its temperature, etc.  
 
-I had to keep modifying the KTA-223v3 to fix original design issues and to adapt it to my needs.  Eventually, I switched to the SparkFun RedBoard Plus.  I added a relay board and a display board, both connected via Qwiic.  The relay board controlled the two sides of the big contactor as well as the solenoid power supply.  I designed a circuit board using KiCad that is an Arduino "shield" -- it mates with the vertical pins of the Arduino.  This board routed signals to connectors for the various sensors and relays.  PCBway fabricated the board.  It was the first time I had designed a printed circuit board in 30 years.  I found KiCad to be an excellent tool and PCBway to be an excellent vendor.
+I had to keep modifying the KTA-223v3 to fix original design issues and to adapt it to my needs.  Eventually, I switched to the SparkFun RedBoard Plus.  I added a relay board and a display board, both connected via Qwiic.  The relay board controlled the two sides of the big contactor as well as the solenoid power supply.  I designed a circuit board using KiCad that is an Arduino "shield" -- it mates with the vertical pins of the Arduino.  This board routed signals to connectors for the various sensors and relays.  PCBway fabricated the board.  It was the first time I had designed a printed circuit board in 30 years.  I found KiCad to be an excellent tool and PCBway to be an excellent vendor.  Here is the schematic for that circuit board:
+
+<img width="1219" height="854" alt="image" src="https://github.com/user-attachments/assets/ae0ddb85-37f2-417c-8171-879a71e00c8b" />
+
 
 In 2022 I 3D-printed a base for the controller, the motor power supply SSR, and the display.  I still use that base, though with the display and Qwiic boards gone, the remaining components could be simply screwed to the wood base. 
 
