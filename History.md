@@ -9,10 +9,11 @@ In 2009 I had a new MIG (Metal Inert Gas) welder, was installing some solar pane
 In 2021, I resolved to reengineer the system to solve the problem of the panels not staying up and to make it independent of an external system like the Mac.  The Mac had been rock solid in its control of this and many other things, but I wanted the system to operate even if all data connections were severed.  I also had a box of Arduinos and thought that an Arduino was a good match for the problem, not too powerful, complex, nor was it power hungry.  I picked the Ocean Controls KTA-223v3, which I had purchased ten years prior but had never used.  I had never built a lithium-ion pack and I had 100 18650s that I had bought two years prior, so I built a pack using a spot welder that I jointly own with another builder.  And although I had used git for years at work, I had never made significant use of GitHub, so that was another opportunity to do things in a more modern and maintainable way.  I used TaskScheduler, a lightweight cooperative task scheduler and found it made my code much easier to understand and debug.
 
 
-Here is a picture of a 2021 version of the controller with a battery pack, contactor, and other electronics on a work bench:
+Here are pictures of a 2021 version of the controller with a battery pack, contactor, and other electronics on a work bench:
 
 <img src="https://github.com/robertbedichek/solartracker/blob/main/solar_tracker_controller_on_bench_close_up_nov15_2021.jpg" border="10" alt="controller" height=60% width=60%>
 
+<img width="768" height="1024" alt="F8301E19-398C-46C2-A69F-4007305D29D6_1_105_c" src="https://github.com/user-attachments/assets/25ebd6b8-d5e8-47cf-bc20-4a4ed4076f8c">
 
 This version of the controller also used a 500A contactor (common name for a relay that switches large currents) to control the polarity of the power delivered to the hydraulic motor.  In one polarity, the pump would extend the panels and in the other, the panels would retract.  
 
@@ -42,7 +43,11 @@ I modified the [Ocean Controls circuit board](https://github.com/robertbedichek/
 
 The battery pack proved problematic, so I removed it and substituted the 100A power supply in late 2022.  This change made the controller and its software simpler; I no longer had to worry about thermal runaway in the battery, keeping the battery charge-balanced, measuring its temperature, etc.  
 
-I had to keep modifying the KTA-223v3 to fix original design issues and to adapt it to my needs.  Eventually, I switched to the SparkFun RedBoard Plus.  I added a relay board and a display board, both connected via Qwiic.  The relay board controlled the two sides of the big contactor as well as the solenoid power supply.  I designed a circuit board using KiCad that is an Arduino "shield" -- it mates with the vertical pins of the Arduino.  This board routed signals to connectors for the various sensors and relays.  PCBway fabricated the board.  It was the first time I had designed a printed circuit board in 30 years.  I found KiCad to be an excellent tool and PCBway to be an excellent vendor.  Here is the schematic for that circuit board:
+I had to keep modifying the KTA-223v3 to fix original design issues and to adapt it to my needs.  Eventually, I switched to the SparkFun RedBoard.
+
+<img width="978" height="740" alt="image" src="https://github.com/user-attachments/assets/fa7786f4-1b97-4b5f-902b-b494cb96f019" />
+
+I added a relay board and a display board, both connected via Qwiic.  The relay board controlled the two sides of the big contactor as well as the solenoid power supply.  I designed a circuit board using KiCad that is an Arduino "shield" -- it mates with the vertical pins of the Arduino.  This board routed signals to connectors for the various sensors and relays.  PCBway fabricated the board.  It was the first time I had designed a printed circuit board in 30 years.  I found KiCad to be an excellent tool and PCBway to be an excellent vendor.  Here is the schematic for that circuit board:
 
 <img width="1219" height="854" alt="image" src="https://github.com/user-attachments/assets/ae0ddb85-37f2-417c-8171-879a71e00c8b" />
 
