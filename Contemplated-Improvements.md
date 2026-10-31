@@ -1,6 +1,30 @@
 
 This page collects planned improvements to the system. Some are software-only and I intend to do this year; others are hardware changes that would require another rebuild. None are urgent; the current system operates reliably.
 
+### Controller replacement (parts ordered October 2026)
+
+I plan to replace the Arduino with the same Waveshare ESP32-S3-POE-ETH-8DI-8DO board and Waveshare Modbus RTU Analog Input 8CH module that now run the pool pump controller (see the poolpumpcontrol wiki). It would have a static address of 192.168.1.8, be powered over Ethernet from the data closet's PoE switch, and send telemetry straight to bedichek.org.
+
+#### Panel position: inclinometer instead of the draw-wire sensor
+
+The draw-wire sensor is noisy, and its string and spring are exposed to rain. I ordered a **WitMotion HWT905-RS485** (Amazon B07W6FFH6D) to replace it. It bolts to the movable frame and measures the panel's tilt directly, with no moving parts and no line of sight to keep clear. Because it measures acceleration and rotation rate as well as angle, it can also sense the panels shaking in the wind, which could trigger a wind-stow mode. I'll log that motion over a few windy days before letting it lower the panels.
+
+| | |
+|---|---|
+| Sensor | Murata SCA3300 accelerometer, gyroscope, magnetometer; IP68 aluminum housing; 1 m cable |
+| Power | 5-36 VDC (runs from the controller's 12 V) |
+| Interface | RS485, Modbus RTU, polled only (function 03 reads, 06 writes); 8 data bits, no parity, 1 stop bit; 9600 baud by default |
+| Bus | Shares the RS485 pair with the analog module (address 1). The sensor's default address is 0x50 (settable 0x01-0x7F); A to A, B to B |
+| Angles | Registers 0x3D-0x42: roll, pitch, yaw, each a 32-bit value (low word first) in thousandths of a degree |
+| Acceleration | Registers 0x34-0x36: value/32768 x 16 g |
+| Rotation rate | Registers 0x37-0x39: value/32768 x 2000 deg/s |
+| Internal filter | BANDWIDTH register 0x1F: 256, 188, 98, 42, 20 (default), 10 or 5 Hz |
+| Changing settings | Write 0xB588 to KEY (0x69) to unlock, write the setting, then 0x0000 to SAVE (0x00), all within 10 seconds |
+
+One read of registers 0x34-0x42 returns acceleration, rotation rate and angle together, about 50 ms at 9600 baud, which leaves room to poll both devices about 10 times a second. The protocol is WitMotion's "High-Precision Sensor Modbus Protocol".
+
+The plan is to try it on the bench with the spare controller first: check that both devices answer on the shared bus, compare its angle against a level, and see what shaking looks like in the rotation rate. Then it goes on the frame, with its measuring axis lined up with the hinges and the cable run along the frame with a drip loop.
+
 ### Software 
 
 * A mechanism to allow me to adjust operating mode and panel position from my iPhone.

@@ -9,6 +9,7 @@ Below is an informal "bill of materials" for this project.  I doubt anyone will 
 
 #### Sensors
 * (1) CALT 1000mm Draw Wire Encoder Sensor 0-5V Analog Output
+* (1) WitMotion HWT905-RS485 inclinometer (ordered October 2026 to replace the draw-wire sensor; see [[Contemplated Improvements]])
 * (1) 7.5 milli-ohm current shunt capable of dissipating heat from passing 100A for a few seconds (75 watts) (source not recorded)
 * (1) Hall Effect Current Transducer QNHCK2-16 DC 10A 2.5V 2V ct clamp Current Transformer Split core Current Sensor (10A,2.5V 2V)
 
